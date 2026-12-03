@@ -3,6 +3,7 @@ __pycache__/
 .pytest_cache/
 parallel_engine/build/
 results/run_*/
+results/demo_pack_cpu.log
 *.zip
 .venv/
 venv/
