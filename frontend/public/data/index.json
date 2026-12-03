@@ -1,0 +1,194 @@
+{
+ "experiments": [
+  {
+   "file": "adaptive-cpu.json",
+   "id": "sim-20261203-162130-1c83aa",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Adaptive execution E5 (cpu)",
+   "created_utc": "2026-12-03T10:51:30Z",
+   "mode": "batch-local",
+   "backend": "E5",
+   "policy": "P4",
+   "scenario": [
+    "NIGHTFALL"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "nightfall-cpu.json",
+   "id": "sim-20261203-162112-15dcd6",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Operation Nightfall (cpu)",
+   "created_utc": "2026-12-03T10:51:12Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "NIGHTFALL"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "parallel-reality-cpu.json",
+   "id": "com-20261203-162305-ad677e",
+   "schema": "tiermind-gpu/comparison",
+   "name": "Parallel Reality (cpu)",
+   "created_utc": "2026-12-03T10:53:05Z",
+   "mode": "batch-local",
+   "backend": null,
+   "policy": null,
+   "scenario": null,
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "policies-nightfall-cpu.json",
+   "id": "pol-20261203-162133-35102d",
+   "schema": "tiermind-gpu/policies",
+   "name": "Policy comparison: Nightfall (cpu)",
+   "created_utc": "2026-12-03T10:51:33Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "NIGHTFALL"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "scenario-A-cpu.json",
+   "id": "sim-20261203-162113-f4e093",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Scenario A (cpu)",
+   "created_utc": "2026-12-03T10:51:13Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "A"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "scenario-B-cpu.json",
+   "id": "sim-20261203-162115-4a55da",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Scenario B (cpu)",
+   "created_utc": "2026-12-03T10:51:15Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "B"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "scenario-C-cpu.json",
+   "id": "sim-20261203-162117-6c2f29",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Scenario C (cpu)",
+   "created_utc": "2026-12-03T10:51:17Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "C"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "scenario-D-cpu.json",
+   "id": "sim-20261203-162118-d2793b",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Scenario D (cpu)",
+   "created_utc": "2026-12-03T10:51:18Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "D"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "scenario-E-cpu.json",
+   "id": "sim-20261203-162120-2b6140",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Scenario E (cpu)",
+   "created_utc": "2026-12-03T10:51:20Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "E"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "scenario-F-cpu.json",
+   "id": "sim-20261203-162122-aa106b",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Scenario F (cpu)",
+   "created_utc": "2026-12-03T10:51:22Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "F"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "scenario-G-cpu.json",
+   "id": "sim-20261203-162124-eb601f",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Scenario G (cpu)",
+   "created_utc": "2026-12-03T10:51:24Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "G"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  },
+  {
+   "file": "scenario-I-cpu.json",
+   "id": "sim-20261203-162125-031bba",
+   "schema": "tiermind-gpu/simulation",
+   "name": "Scenario I (cpu)",
+   "created_utc": "2026-12-03T10:51:25Z",
+   "mode": "batch-local",
+   "backend": "E1",
+   "policy": "P4",
+   "scenario": [
+    "I"
+   ],
+   "gpu": null,
+   "openmp": false,
+   "status": "completed"
+  }
+ ]
+}

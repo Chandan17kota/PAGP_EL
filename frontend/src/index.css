@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Consolas", ui-monospace, monospace;
+  --color-bg: #070b14;
+  --color-panel: #0d1424;
+  --color-panel2: #111a2e;
+  --color-line: #1e2a44;
+  --color-mute: #8090ad;
+  --color-ink: #dbe4f5;
+  --color-nvme: #22d3ee;
+  --color-ssd: #34d399;
+  --color-hdd: #f59e0b;
+  --color-crit: #f0516a;
+  --color-gpu: #76e36b;
+  --color-cpu: #8b8cf6;
+  --color-warn: #fbbf24;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(60, 90, 140, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(60, 90, 140, 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: #1e2a44; border-radius: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+.recharts-cartesian-grid line { stroke: #1a2540; }
+.recharts-text { fill: #8090ad; font-size: 11px; }
+.recharts-tooltip-wrapper { outline: none; }
+input[type="range"] { accent-color: #22d3ee; }
+select, input { color-scheme: dark; }
+@keyframes pulse-ring { 0% { opacity: .9 } 50% { opacity: .35 } 100% { opacity: .9 } }
+.pulse { animation: pulse-ring 1.6s ease-in-out infinite; }

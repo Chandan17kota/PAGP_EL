@@ -1,0 +1,39 @@
+
+N=1000 pop=100 gen=31 evals=3000 wall=1.63s (problem build 0.03s) feasible=100/100
+  repair                0.523s   32.0%  calls=3000
+  framework_other       0.497s   30.4%  calls=1
+  evaluate              0.376s   23.0%  calls=3000
+  survival              0.050s    3.1%  calls=30
+  seeding               0.049s    3.0%  calls=1
+  mutation              0.048s    2.9%  calls=2900
+  crossover             0.043s    2.6%  calls=1450
+  selection             0.036s    2.2%  calls=29
+  derive                0.007s    0.5%  calls=30
+  encode                0.005s    0.3%  calls=30
+  setup_tables_plan     0.001s    0.0%  calls=1
+
+N=10000 pop=100 gen=31 evals=3000 wall=16.26s (problem build 0.42s) feasible=100/100
+  evaluate              5.403s   33.2%  calls=3000
+  repair                5.384s   33.1%  calls=3000
+  framework_other       2.990s   18.4%  calls=1
+  seeding               0.839s    5.2%  calls=1
+  crossover             0.742s    4.6%  calls=1450
+  mutation              0.666s    4.1%  calls=2900
+  survival              0.089s    0.6%  calls=30
+  selection             0.068s    0.4%  calls=29
+  encode                0.055s    0.3%  calls=30
+  derive                0.014s    0.1%  calls=30
+  setup_tables_plan     0.008s    0.0%  calls=1
+
+N=50000 pop=100 gen=31 evals=3000 wall=82.28s (problem build 2.38s) feasible=100/100
+  evaluate             31.841s   38.7%  calls=3000
+  repair               25.064s   30.5%  calls=3000
+  framework_other      13.034s   15.8%  calls=1
+  seeding               4.288s    5.2%  calls=1
+  crossover             3.748s    4.6%  calls=1450
+  mutation              3.656s    4.4%  calls=2900
+  encode                0.327s    0.4%  calls=30
+  survival              0.162s    0.2%  calls=30
+  setup_tables_plan     0.072s    0.1%  calls=1
+  selection             0.070s    0.1%  calls=29
+  derive                0.021s    0.0%  calls=30

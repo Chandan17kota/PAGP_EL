@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+parallel_engine/build/
+results/run_*/
+*.zip
+.venv/
+venv/
+node_modules/
+frontend/dist/
+# experiments created from the UI (live runs, saved sessions, imports); the demo pack stays tracked
+results/experiments/live-*.json
+results/experiments/session-*.json
+results/experiments/imported-*.json
+install_npm.log

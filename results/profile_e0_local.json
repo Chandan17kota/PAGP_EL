@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "host": "local",
+  "machine": "AMD64",
+  "python": "3.12.6",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "backend": "E0 numpy"
+ },
+ "rows": [
+  {
+   "n": 1000,
+   "pop": 100,
+   "n_gen": 31,
+   "n_evals": 3000,
+   "wall_s": 1.6348060999880545,
+   "profile": {
+    "crossover": {
+     "seconds": 0.04286470005172305,
+     "calls": 1450
+    },
+    "derive": {
+     "seconds": 0.00741250001010485,
+     "calls": 30
+    },
+    "encode": {
+     "seconds": 0.005203900072956458,
+     "calls": 30
+    },
+    "evaluate": {
+     "seconds": 0.37576569998054765,
+     "calls": 3000
+    },
+    "framework_other": {
+     "seconds": 0.4968331998970825,
+     "calls": 1
+    },
+    "mutation": {
+     "seconds": 0.047834099939791486,
+     "calls": 2900
+    },
+    "repair": {
+     "seconds": 0.5231589000904933,
+     "calls": 3000
+    },
+    "seeding": {
+     "seconds": 0.04901439999230206,
+     "calls": 1
+    },
+    "selection": {
+     "seconds": 0.036047899950062856,
+     "calls": 29
+    },
+    "setup_tables_plan": {
+     "seconds": 0.0006741999823134392,
+     "calls": 1
+    },
+    "survival": {
+     "seconds": 0.04999660002067685,
+     "calls": 30
+    }
+   },
+   "n_feasible": 100
+  },
+  {
+   "n": 10000,
+   "pop": 100,
+   "n_gen": 31,
+   "n_evals": 3000,
+   "wall_s": 16.26020509999944,
+   "profile": {
+    "crossover": {
+     "seconds": 0.7420112999679986,
+     "calls": 1450
+    },
+    "derive": {
+     "seconds": 0.014365999842993915,
+     "calls": 30
+    },
+    "encode": {
+     "seconds": 0.05516790002002381,
+     "calls": 30
+    },
+    "evaluate": {
+     "seconds": 5.4034621001337655,
+     "calls": 3000
+    },
+    "framework_other": {
+     "seconds": 2.9898943000589497,
+     "calls": 1
+    },
+    "mutation": {
+     "seconds": 0.6661978999036364,
+     "calls": 2900
+    },
+    "repair": {
+     "seconds": 5.384362799930386,
+     "calls": 3000
+    },
+    "seeding": {
+     "seconds": 0.8394994999980554,
+     "calls": 1
+    },
+    "selection": {
+     "seconds": 0.06786600008490495,
+     "calls": 29
+    },
+    "setup_tables_plan": {
+     "seconds": 0.007924799981992692,
+     "calls": 1
+    },
+    "survival": {
+     "seconds": 0.08945250007673167,
+     "calls": 30
+    }
+   },
+   "n_feasible": 100
+  },
+  {
+   "n": 50000,
+   "pop": 100,
+   "n_gen": 31,
+   "n_evals": 3000,
+   "wall_s": 82.28404670002055,
+   "profile": {
+    "crossover": {
+     "seconds": 3.7484523000021,
+     "calls": 1450
+    },
+    "derive": {
+     "seconds": 0.020855600072536618,
+     "calls": 30
+    },
+    "encode": {
+     "seconds": 0.3266430998337455,
+     "calls": 30
+    },
+    "evaluate": {
+     "seconds": 31.841340299957665,
+     "calls": 3000
+    },
+    "framework_other": {
+     "seconds": 13.03416539990576,
+     "calls": 1
+    },
+    "mutation": {
+     "seconds": 3.6557097001059446,
+     "calls": 2900
+    },
+    "repair": {
+     "seconds": 25.06390720003401,
+     "calls": 3000
+    },
+    "seeding": {
+     "seconds": 4.28798240001197,
+     "calls": 1
+    },
+    "selection": {
+     "seconds": 0.07049820007523522,
+     "calls": 29
+    },
+    "setup_tables_plan": {
+     "seconds": 0.07213570000021718,
+     "calls": 1
+    },
+    "survival": {
+     "seconds": 0.16235680002137087,
+     "calls": 30
+    }
+   },
+   "n_feasible": 100
+  }
+ ]
+}
